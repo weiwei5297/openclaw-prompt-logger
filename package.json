@@ -8,15 +8,15 @@
     "plugin",
     "prompt-logger"
   ],
-  "homepage": "https://github.com/YOUR_USERNAME/openclaw-prompt-logger#readme",
+  "homepage": "https://github.com/weiwei5297/openclaw-prompt-logger#readme",
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/openclaw-prompt-logger/issues"
+    "url": "https://github.com/weiwei5297/openclaw-prompt-logger/issues"
   },
   "license": "MIT",
-  "author": "Your GitHub Username",
+  "author": "weiwei5297",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/openclaw-prompt-logger.git"
+    "url": "https://github.com/weiwei5297/openclaw-prompt-logger.git"
   },
   "type": "module",
   "main": "index.ts",

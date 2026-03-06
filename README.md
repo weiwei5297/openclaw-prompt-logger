@@ -1,4 +1,4 @@
-# OpenClaw Prompt Logger
+# 📦 OpenClaw Prompt Logger
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Plugin-blue)](https://github.com/openclaw/openclaw)
@@ -19,7 +19,7 @@
 
 ```bash
 cd /path/to/openclaw/extensions
-git clone https://github.com/YOUR_USERNAME/openclaw-prompt-logger.git
+git clone https://github.com/weiwei5297/openclaw-prompt-logger.git
 ```
 
 然后在 OpenClaw 中启用插件：
@@ -91,8 +91,8 @@ extensions/prompt-logger/
 
 ## 📧 联系
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- Issue: [https://github.com/YOUR_USERNAME/openclaw-prompt-logger/issues](https://github.com/YOUR_USERNAME/openclaw-prompt-logger/issues)
+- GitHub: [@weiwei5297](https://github.com/weiwei5297)
+- Issue: [https://github.com/weiwei5297/openclaw-prompt-logger/issues](https://github.com/weiwei5297/openclaw-prompt-logger/issues)
 
 ---
 

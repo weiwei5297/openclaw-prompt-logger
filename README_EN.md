@@ -1,15 +1,15 @@
-# OpenClaw Prompt Logger
+# 📦 OpenClaw Prompt Logger (English)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Plugin-blue)](https://github.com/openclaw/openclaw)
 
-A OpenClaw plugin for logging prompts and LLM outputs for debugging purposes.
+An OpenClaw plugin for logging prompts and LLM outputs before and after calls, for debugging purposes.
 
 ## 🚀 Features
 
-- **Before Prompt Build**: Logs context and prompt content before building the prompt
-- **Agent End**: Logs run status, duration, and error information when agent finishes
-- **LLM Output**: Logs model info, assistant text, and token usage when LLM responds
+- **Before Prompt Build**: Log context and prompt content before building the prompt
+- **Agent End**: Log execution status, duration, and error information when agent finishes
+- **LLM Output**: Log model info, assistant text, and token usage when LLM responds
 
 ## 📦 Installation
 
@@ -19,7 +19,7 @@ Copy the plugin to OpenClaw's `extensions` directory:
 
 ```bash
 cd /path/to/openclaw/extensions
-git clone https://github.com/YOUR_USERNAME/openclaw-prompt-logger.git
+git clone https://github.com/weiwei5297/openclaw-prompt-logger.git
 ```
 
 Then enable the plugin in OpenClaw:
@@ -53,14 +53,14 @@ pnpm test:watch
 
 ### Modify Hook Logic
 
-Edit `prompt-logger.ts` to customize log format or add new logging information.
+Edit `prompt-logger.ts` to change log format or add new logging features.
 
 ## 📁 File Structure
 
 ```
 extensions/prompt-logger/
-├── index.ts              # Plugin entry, registers hooks
-├── prompt-logger.ts      # Hook handler implementation
+├── index.ts              # Plugin entry point, registers hooks
+├── prompt-logger.ts      # Hook handler implementations
 ├── prompt-logger.test.ts # Unit tests
 ├── openclaw.plugin.json  # Plugin configuration
 ├── package.json          # NPM package configuration
@@ -69,16 +69,16 @@ extensions/prompt-logger/
 
 ## 🔧 Configuration
 
-The plugin uses default configuration out of the box. No additional setup required. To customize, modify `openclaw.plugin.json`.
+The plugin uses default configuration and requires no additional setup. To customize, modify `openclaw.plugin.json`.
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome!
+Contributions are welcome!
 
 1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
 ## 📄 License
@@ -87,12 +87,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgments
 
-- [OpenClaw](https://github.com/openclaw/openclaw) - An amazing open-source LLM application framework
+- [OpenClaw](https://github.com/openclaw/openclaw) - An excellent open-source LLM application framework
 
 ## 📧 Contact
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- Issues: [https://github.com/YOUR_USERNAME/openclaw-prompt-logger/issues](https://github.com/YOUR_USERNAME/openclaw-prompt-logger/issues)
+- GitHub: [@weiwei5297](https://github.com/weiwei5297)
+- Issue: [https://github.com/weiwei5297/openclaw-prompt-logger/issues](https://github.com/weiwei5297/openclaw-prompt-logger/issues)
 
 ---
 
