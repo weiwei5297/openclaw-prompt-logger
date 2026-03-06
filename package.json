@@ -1,0 +1,33 @@
+{
+  "name": "openclaw-prompt-logger",
+  "version": "1.0.0",
+  "description": "OpenClaw prompt logger plugin - Log prompts and LLM outputs for debugging",
+  "keywords": [
+    "llm",
+    "openclaw",
+    "plugin",
+    "prompt-logger"
+  ],
+  "homepage": "https://github.com/YOUR_USERNAME/openclaw-prompt-logger#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/openclaw-prompt-logger/issues"
+  },
+  "license": "MIT",
+  "author": "Your GitHub Username",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/openclaw-prompt-logger.git"
+  },
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@openclaw/plugin-sdk": "latest"
+  },
+  "devDependencies": {
+    "vitest": "^2.0.0"
+  }
+}

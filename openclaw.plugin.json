@@ -1,0 +1,11 @@
+{
+  "id": "prompt-logger",
+  "name": "Prompt Logger",
+  "version": "1.0.0",
+  "description": "Log prompts and LLM outputs for debugging",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
